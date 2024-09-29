@@ -3,7 +3,7 @@
 ## Project Description
 RentHub Connect is a web app for apartment management, focused on simplifying room bookings, rent payments, and admin tasks. Built on Django, it offers straightforward payment tracking, maintenance requests, and efficient room management for administrators.
 
-## Project documentation
+## Project Documentation
 * [[Project Development Plan]]
 * [Vision and Scope](https://docs.google.com/document/d/1Wsx3GNd7tnee5MSvxD7LutaDATKzdYSilZCzCAl7u4g)
 * [[Requirements]]
