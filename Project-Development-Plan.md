@@ -8,72 +8,60 @@ The project will produce a web application for apartment management that allows 
 Development will use an iterative process. Each iteration has a length of one week starting on Monday and ending on Sunday.
 
 ## Project Documents
-Project documents and technical documents are stored in the project wiki on GitHub.
+Project documents and technical documents are stored in the project [wiki](https://github.com/Pong50887/RentHub-Connect/wiki) on GitHub.
 Project documents include:
 * [Project Plan](https://github.com/Pong50887/RentHub-Connect/wiki/Project-Development-Plan)
 * [Requirements](https://github.com/Pong50887/RentHub-Connect/wiki/Requirements)
 * [Vision and Scope Statement](https://docs.google.com/document/d/1Wsx3GNd7tnee5MSvxD7LutaDATKzdYSilZCzCAl7u4g)
 * Iteration Plan for each iteration
+
 Tasks and other work for each iteration are recorded in a GitHub Project attached to the repository. The GitHub Project contains a Task Board for each iteration.
 The GitHub issue tracker is used to record defects and other issues.
 ## Workflow
 Each iteration starts on Monday and ends on Sunday.
-At the start of each iteration, the Vision, Project Plan, and Requirements are reviewed and updated.
-A goal for the iteration and at least one milestone are defined and written in the Iteration Plan.
-Major work for the iteration is defined and recorded in the Iteration Plan.
-The application design is reviewed and revised (if needed) for new features to be added.
-The Iteration Plan, including the goal, milestone(s), and major work, is added to the wiki.
-Tasks are defined and written in the Project Backlog on GitHub.
-A GitHub Task Board for this iteration is created to track work in this iteration.
-GitHub Flow is used to manage code.
-For each iteration, a new branch is created from main, and work is committed to that branch.
-At the end of the iteration, after the work is tested, a Pull Request is opened to initiate a final review.
-When the work is satisfactory, the branch is merged into main, and the Pull Request is closed. 
-Defects and other issues are recorded in a GitHub Issue Tracker.
+* At the start of each iteration, the Vision, Project Plan, and Requirements are reviewed and updated.
+* A goal for the iteration and at least one milestone are defined and written in the Iteration Plan.
+* Major work for the iteration is defined and recorded in the Iteration Plan.
+* The application design is reviewed and revised (if needed) for new features to be added.
+* The Iteration Plan, including the goal, milestone(s), and major work, is added to the wiki.
+* Tasks are defined and written in the Project Backlog on GitHub.
+* A GitHub Task Board for this iteration is created to track work in this iteration.
+* GitHub Flow is used to manage code.
+  - For each iteration, a new branch is created from main, and work is committed to that branch.
+  - At the end of the iteration, after the work is tested, a Pull Request is opened to initiate a final review.
+  - When the work is satisfactory, the branch is merged into main, and the Pull Request is closed. 
+* Defects and other issues are recorded in a GitHub Issue Tracker.
 
-Technology and Tools
-The application is written in Python using the Django web framework.
-GitHub Wiki for project documents.
-GitHub Project for backlog, task planning, and iteration task boards.
-PyCharm IDE for coding and running tests.
-Discord application for communication with the teammates.
-Timeline
-Week
-Major Work and Features
-1
-       Implement basic navigation buttons.
-Implement room booking functionality.
-Implement the admin management feature for room oversight.
-2
-Create a method for generating QR codes for payment.
-Allow users to submit receipts for rent payments.
-Improve user interface for better navigation.
-3
-Integrate feedback and complaint management into the system.
-Test the application across different operating systems.
-4
-Create data fixtures for initial user credentials and room data.
-Review, document, and clean up all code.
-Ensure the application is ready for deployment.
+## Technology and Tools
+* The application is written in Python using the Django web framework.
+* GitHub Wiki for project documents.
+* GitHub Project for backlog, task planning, and iteration task boards.
+* PyCharm IDE for coding and running tests.
+* Discord application for communication with the teammates.
 
+## Timeline
+|Week|Major Work and Features|
+|:---------:|-------------------------|
+|1|Implement basic navigation buttons.|
+||Implement room booking functionality.|
+||Implement the admin management feature for room oversight.|
+|2|Create a method for generating QR codes for payment.|
+||Allow users to submit receipts for rent payments.|
+||Improve user interface for better navigation.|
+|3|Integrate feedback and complaint management into the system.|
+||Test the application across different operating systems.|
+|4|Create data fixtures for initial user credentials and room data.|
+||Review, document, and clean up all code.|
+||Ensure the application is ready for deployment.|
 
-
-
-
-
-
-
-Milestones
-Iteration
-Milestone
-1
-The application allows users to book rooms and also allows admin to manage the room
-2
-The QR code payment system is implemented, and admin management features are functional.  Allow users to submit rent receipts.
-3
-The feedback and complaint management system is integrated and operational.
-4
-The application runs on platforms meeting the software requirements, with initial data available for user setup.
+## Milestones
+|Iteration|Milestone|
+|:---------:|-------------------------|
+|1|The application allows users to book rooms and also allows admin to manage the room.
+|2|The QR code payment system is implemented, and admin management features are functional.  
+||Allow users to submit rent receipts.|
+|3|The feedback and complaint management system is integrated and operational.|
+|4|The application runs on platforms meeting the software requirements, with initial data available for user setup.|
 
 
 
