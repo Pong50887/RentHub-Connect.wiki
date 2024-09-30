@@ -12,6 +12,6 @@
 |9|As a User, I want to receive notifications about rent due so I’ll know when to pay.|Users receive reminders via email and/or app notifications before the due date.|
 |10|As an admin, I want to edit room information so that I can correct the details.|Admins can update room details, including descriptions, availability, and pricing.|
 |11|As a property owner, I want to view a dashboard of overall rental payments to easily track income.|The dashboard displays total rental income, and missed payments.|
-
+|12|As a property owner, I want to view a list of all rooms to check their rental status.|The owner can view a list of all rooms with their current rental status.|
 
 
