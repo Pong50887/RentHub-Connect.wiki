@@ -11,4 +11,7 @@
 |8|As a User, I want to see a preview of the place I’ll be renting so I can decide whether to rent it.|Users can view photos and details of the room, including amenities and floor plans.|
 |9|As a User, I want to receive notifications about rent due so I’ll know when to pay.|Users receive reminders via email and/or app notifications before the due date.|
 |10|As an admin, I want to edit room information so that I can correct the details.|Admins can update room details, including descriptions, availability, and pricing.|
+|11|As a property owner, I want to view a dashboard of overall rental payments to easily track income.|The dashboard displays total rental income, and missed payments.|
+
+
 
