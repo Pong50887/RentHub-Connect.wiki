@@ -38,7 +38,7 @@ Each iteration starts on Monday and ends on Sunday.
 * The frontend of the application is developed in JavaScript using the React library.
 * GitHub Wiki for project documents.
 * GitHub Project for backlog, task planning, and iteration task boards.
-* PyCharm IDE for coding and running tests.
+* PyCharm and VSCode are used as IDEs for coding and running tests.
 * Discord application for communication with the teammates.
 
 ## Timeline
