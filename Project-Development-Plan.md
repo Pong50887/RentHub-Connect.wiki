@@ -14,6 +14,7 @@ Project documents include:
 * [Requirements](https://github.com/Pong50887/RentHub-Connect/wiki/Requirements)
 * [Vision and Scope Statement](https://docs.google.com/document/d/1Wsx3GNd7tnee5MSvxD7LutaDATKzdYSilZCzCAl7u4g)
 * Iteration Plan for each iteration
+* Additional documentation will be added later.
 
 Tasks and other work for each iteration are recorded in a GitHub Project attached to the repository. The GitHub Project contains a Task Board for each iteration.
 The GitHub issue tracker is used to record defects and other issues.
