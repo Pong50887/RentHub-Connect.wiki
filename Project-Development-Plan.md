@@ -34,8 +34,7 @@ Each iteration starts on Monday and ends on Sunday.
 * Defects and other issues are recorded in a GitHub Issue Tracker.
 
 ## Technology and Tools
-* The backend of the application is built with Python using the Django web framework.
-* The frontend of the application is developed in JavaScript using the React library.
+* The application is written in Python using the Django web framework.
 * GitHub Wiki for project documents.
 * GitHub Project for backlog, task planning, and iteration task boards.
 * PyCharm and VSCode are used as IDEs for coding and running tests.
