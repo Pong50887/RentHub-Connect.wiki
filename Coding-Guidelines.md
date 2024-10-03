@@ -100,4 +100,5 @@ Example:
 git commit -m "Added payment processing to booking system"
 ```
 
+
 These guidelines help ensure clean, efficient, and maintainable code for the project.
