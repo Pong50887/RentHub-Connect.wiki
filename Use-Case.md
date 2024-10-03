@@ -159,5 +159,6 @@
 1. The admin attempts to post an announcement.
 2. The system displays a message indicating that the announcement failed to be posted.
 
+## Use Case Diagram
 ![RentHub-Use Case Diagram drawio](https://github.com/user-attachments/assets/e166ecd3-7cd7-474e-af69-37e64e5a26e9)
 
