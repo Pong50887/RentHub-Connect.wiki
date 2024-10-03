@@ -11,10 +11,10 @@
 
 ``Rental``: Represents the rental agreements connecting rooms to renters.
 
-``PropertyOwner``: Represents the owners managing their properties and rental statuses.
+``PropertyOwner``: Represents the property owner who can see the dashboard
 
 ``MaintenanceRequest``: Represents requests submitted by renters for maintenance issues.
 
-``Renter``: Represents individuals renting rooms, providing basic information.
+``Renter``: Represents individuals renting rooms
 
 ``Transaction``: Represents financial transactions related to rent payments.
