@@ -1,5 +1,3 @@
-#Use Case
-
 ## Use Case ID: RH_001
 **Use case name:** View announcements  
 **Actor:** Visiting User, Renter  
