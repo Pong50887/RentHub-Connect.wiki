@@ -2,12 +2,14 @@
 **Use case name:** View announcements  
 **Actor:** Visiting User, Renter  
 **Main Scenario:** A visiting user or renter views announcements from the admin.
+
 **Basic Flow:**
 1. The user visits the system.
 2. The system displays announcements in the announcement section on the home page.
 3. The user views the announcements.
 
 **Alternative Scenario:** No announcements are available.
+
 **Alternative Flow:**
 1. The user visits the system.
 2. The system indicates that there are no announcements available.
@@ -26,6 +28,7 @@
 5. The renter receives a payment confirmation.
 
 **Alternative Scenario:** Payment fails due to any system error.
+
 **Alternative Flow:**
 1. The renter attempts to make a payment.
 2. The system fails to process the payment and displays an error message.
@@ -43,6 +46,7 @@
 4. The renter receives a confirmation that the request was submitted successfully.
 
 **Alternative Scenario:** Maintenance request submission fails.
+
 **Alternative Flow:**
 1. The renter submits a maintenance request.
 2. The system encounters an error due to missing information and displays a failure message.
@@ -59,6 +63,7 @@
 3. The system displays the current rental status, including rent due dates and payments made.
 
 **Alternative Scenario:** The renter has no rent history.
+
 **Alternative Flow:**
 1. The renter navigates to the payment section.
 2. The system displays the message, “User doesn’t have any rented rooms.”
@@ -77,6 +82,7 @@
 5. The user is redirected to the home page.
 
 **Alternative Scenario:** Login failed due to incorrect credentials.
+
 **Alternative Flow:**
 1. The user opens the system and enters incorrect login credentials.
 2. The system displays a message indicating the login failure.
@@ -105,6 +111,7 @@
 5. The system saves the updated room details.
 
 **Alternative Scenario:** Update fails due to incorrect or missing data.
+
 **Alternative Flow:**
 1. The admin edits room details.
 2. The admin attempts to publish the room.
@@ -138,6 +145,7 @@
 6. After the issue has been resolved, the admin notifies the renter who submitted the maintenance request.
 
 **Alternative Scenario:** There is currently no new maintenance request.
+
 **Alternative Flow:**
 1. The admin checks the maintenance request section.
 2. The system indicates that there are no pending maintenance requests.
@@ -154,6 +162,7 @@
 3. The admin posts the announcement.
 
 **Alternative Scenario:** Posting an announcement fails due to a system error.
+
 **Alternative Flow:**
 1. The admin attempts to post an announcement.
 2. The system displays a message indicating that the announcement failed to be posted.
