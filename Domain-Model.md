@@ -3,4 +3,4 @@
 
 ## Explanation
 
-**Announcement**: Represents notifications made by the admin to inform users of important updates.
+<span style="background-color: #f0f0f0; padding: 4px; border-radius: 3px;">Announcement</span>: Represents notifications made by the admin to inform users of important updates.
