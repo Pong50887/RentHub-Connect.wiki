@@ -3,4 +3,4 @@
 
 ## Explanation
 
-Represents notifications made by the admin to inform users of updates.
+Announcement: Represents notifications made by the admin to inform users of important updates.
