@@ -13,5 +13,5 @@
 |10|As a renter, I want to check whether the place is currently occupied and see the occupation period.|Users can view a calendar indicating occupied and available dates for each room.|
 |11|As a renter, I want to see a preview of the place I’ll be renting so I can decide whether to rent it.|Users can view photos and details of the room, including amenities and floor plans.|
 |12|As a renter, I want to receive notifications about rent due so I’ll know when to pay.|Users receive reminders via email and/or app notifications before the due date.|
-|13|As a renter, I want to receive the confirmation notification that my rent request was successful or denied.|Users receive a confirmation message via email and/or app notifications after their rent request has been approved.|
+|13|As a renter, I want to receive the confirmation notification that my rent request was successful or denied.|Users receive a confirmation message via app notifications after their rent request has been approved.|
 
