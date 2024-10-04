@@ -1,6 +1,7 @@
 # RentHub Class Diagram
 
-![RentHub-Class Diagram drawio (1)](https://github.com/user-attachments/assets/4cad977c-8c27-42fe-addc-9a91f10b351e)
+![RentHub-Class Diagram](https://github.com/user-attachments/assets/aa33bab7-9e75-4693-97d1-b47464bfda77)
+
 
 # Explanation
 ## Classes
