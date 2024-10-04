@@ -14,7 +14,7 @@
 
 ``Room``: Represents the available rental spaces within the property.
 
-``Announcement``: Represents notifications made by the admin to inform users of important updates.
+``Announcement``: Represents announcements made by the admin to inform users of important updates.
 
 ``MaintenanceRequest``: Represents requests submitted by renters for maintenance issues.
 
