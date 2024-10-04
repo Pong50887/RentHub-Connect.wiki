@@ -1,4 +1,4 @@
-# Coding Guidelines
+# RentHub Connect Coding Guidelines
 
 ### 1. PEP8 Compliance
 Follow PEP8 for basic formatting, including:
