@@ -1,3 +1,6 @@
+## Use Case Diagram
+![RentHub-Use Case Diagram drawio](https://github.com/user-attachments/assets/f7c13e7f-a48a-4b31-9dbf-8c07b2bb7aa7)
+
 ## Use Case ID: RH_001
 **Use case name:** View announcements  
 **Actor:** Visiting User, Renter  
@@ -166,7 +169,3 @@
 **Alternative Flow:**
 1. The admin attempts to post an announcement.
 2. The system displays a message indicating that the announcement failed to be posted.
-
-## Use Case Diagram
-![RentHub-Use Case Diagram drawio](https://github.com/user-attachments/assets/e166ecd3-7cd7-474e-af69-37e64e5a26e9)
-
