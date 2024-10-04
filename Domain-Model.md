@@ -3,7 +3,7 @@
 
 ## Explanation
 
-``Announcement``: Represents notifications made by the admin to inform users of important updates.
+``Announcement``: Represents announcements made by the admin to inform users of important updates.
 
 ``Admin``: Represents the admin responsible for managing operations and overseeing rentals.
 
