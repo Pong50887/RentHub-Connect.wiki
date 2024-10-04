@@ -1,4 +1,4 @@
-## Use Case Diagram
+# RentHub Connect Use Case Diagram
 ![RentHub-Use Case Diagram drawio](https://github.com/user-attachments/assets/f7c13e7f-a48a-4b31-9dbf-8c07b2bb7aa7)
 
 ## Use Case ID: RH_001
