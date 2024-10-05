@@ -1,7 +1,7 @@
 # RentHub Connect User Stories
 |ID|User Story|Acceptance Criteria|
 |:---------:|-------------|------------|
-|1|As a property owner, I want to view a dashboard of overall rental payments to easily track my income.|The dashboard displays total rental income, and missed payments.|
+|1|As a property owner, I want to view a dashboard of overall rental payments to easily track my income.|The dashboard displays their total rental income, and missed payments.|
 |2|As a property owner, I want to view a list of all of my rooms to check their rental status.|The owner can view a list of all of their rooms with their current rental status.|
 |3|As an admin, I want a report dashboard so I can view submitted issues from residents.|Admins can view a list of submitted issues, filter them by status, and see details of each report.|
 |4|As an admin, I want a payment checking system so I can check if each renter has paid their rent, common area fee, and utility costs.|Admins can see the payment status for each user, including due dates and payment history.|
