@@ -1,3 +1,5 @@
+# RentHub Connect Iteration 1 Plan
+
 ## Goal
 The goal is to implement basic room booking functionality for users and allow admins to manage room details. This will provide a solid foundation for future development.
 
