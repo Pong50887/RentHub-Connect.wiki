@@ -13,3 +13,6 @@ RentHub Connect is a web app for apartment management, focused on simplifying ro
 * [[Class Diagram]]
 * [[Use Case]]
 * [[Coding Guidelines]]
+
+## Iteration Plans
+* [[Iteration 1 Plan]]
