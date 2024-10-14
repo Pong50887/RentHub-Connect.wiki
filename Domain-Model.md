@@ -10,6 +10,8 @@
 
 ``Room``: Represents the available rental spaces within the property.
 
+``RoomType``: Represents the type of the room property.
+
 ``Rental``: Represents the rental agreements connecting rooms to renters.
 
 ``PropertyOwner``: Represents the owner with dashboard access to view rental payments.
