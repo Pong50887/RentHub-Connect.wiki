@@ -1,7 +1,6 @@
 # RentHub Connect Class Diagram
 
-![RentHub-Class Diagram](https://github.com/user-attachments/assets/aa33bab7-9e75-4693-97d1-b47464bfda77)
-
+![RentHub-Class Diagram](https://github.com/user-attachments/assets/3a0d8b4e-177a-457d-b56f-25f78dc51a00)
 
 # Explanation
 ## Classes
