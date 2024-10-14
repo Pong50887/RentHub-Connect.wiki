@@ -48,6 +48,8 @@ Each iteration starts on Monday and ends on Sunday.
 ||Implement the admin management feature for room oversight.|
 |2|Create a method for generating QR codes for payment.|
 ||Allow users to submit receipts for rent payments.|
+||Create a Notification Center system.|
+||Implement Announcement feature.|
 ||Improve user interface for better navigation.|
 |3|Integrate feedback and complaint management into the system.|
 ||Test the application across different operating systems.|
@@ -61,6 +63,8 @@ Each iteration starts on Monday and ends on Sunday.
 |1|The application allows users to book rooms and also allows admin to manage the room.
 |2|The QR code payment system is implemented, and admin management features are functional.  
 ||Allow users to submit rent receipts.|
+||Users can receive notifications.|
+||Announcement can be created and displayed on home page.|
 |3|The feedback and complaint management system is integrated and operational.|
 |4|The application runs on platforms meeting the software requirements, with initial data available for user setup.|
 
