@@ -1,5 +1,6 @@
 # RentHub Connect Domain Model
-<img width="776" alt="Domain Model" src="https://github.com/user-attachments/assets/e68b06cb-c5d1-4954-b3b0-c9b7b5104b14">
+<img width="776" alt="Domain Model" src="https://github.com/user-attachments/assets/c84a4d6e-6ad9-46e0-8cd6-21b69af32d4d">
+
 
 ## Explanation
 
