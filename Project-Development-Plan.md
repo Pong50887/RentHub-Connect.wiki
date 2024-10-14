@@ -52,6 +52,7 @@ Each iteration starts on Monday and ends on Sunday.
 ||Implement Announcement feature.|
 ||Improve user interface for better navigation.|
 |3|Integrate feedback and complaint management into the system.|
+||Allow renters to see their maintenance fees.|
 ||Test the application across different operating systems.|
 |4|Create data fixtures for initial user credentials and room data.|
 ||Review, document, and clean up all code.|
@@ -66,6 +67,7 @@ Each iteration starts on Monday and ends on Sunday.
 ||Users can receive notifications.|
 ||Announcement can be created and displayed on home page.|
 |3|The feedback and complaint management system is integrated and operational.|
+||Renter can see their maintenance fees information.|
 |4|The application runs on platforms meeting the software requirements, with initial data available for user setup.|
 
 
