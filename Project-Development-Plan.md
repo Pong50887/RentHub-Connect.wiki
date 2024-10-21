@@ -70,6 +70,8 @@ Each iteration starts on Monday and ends on Sunday.
 ||Announcement can be created and displayed on home page.|
 |3|The feedback and complaint management system is integrated and operational.|
 ||Renter can see their maintenance fees information.|
+||Payment history now displays detailed transaction information.|
+||Admins can verify renters' rent requests through a system.|
 |4|The application runs on platforms meeting the software requirements, with initial data available for user setup.|
 
 
