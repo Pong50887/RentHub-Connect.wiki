@@ -53,9 +53,7 @@ Each iteration starts on Monday and ends on Sunday.
 ||Improve user interface for better navigation.|
 |3|Integrate feedback and complaint management into the system.|
 ||Allow renters to see their maintenance fees.|
-||Test the application across different operating systems.|
 ||Update the Rental and Transaction models to support the new features.||
-||Create a method for admins to verify renter's rent requests.||
 |4|Create data fixtures for initial user credentials and room data.|
 ||Review, document, and clean up all code.|
 ||Ensure the application is ready for deployment.|
@@ -69,9 +67,7 @@ Each iteration starts on Monday and ends on Sunday.
 ||Users can receive notifications.|
 ||Announcement can be created and displayed on home page.|
 |3|The feedback and complaint management system is integrated and operational.|
-||Renter can see their maintenance fees information.|
 ||Payment history now displays detailed transaction information.|
-||Admins can verify renters' rent requests through a system.|
 |4|The application runs on platforms meeting the software requirements, with initial data available for user setup.|
 
 
