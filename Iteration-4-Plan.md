@@ -1,4 +1,4 @@
-# RentHub Connect Iteration 3 Plan
+# RentHub Connect Iteration 4 Plan
 
 ## Goal
 The goal for Iteration 4 is to set up Amazon S3 for secure media file storage, review and clean up the code for completeness, and enhance the user interface for a smoother experience. Additional features will include allowing users to select their rental start date and duration and implementing a search and filter system to make finding rooms easier.
