@@ -54,9 +54,10 @@ Each iteration starts on Monday and ends on Sunday.
 |3|Integrate feedback and complaint management into the system.|
 ||Allow renters to see their maintenance fees.|
 ||Update the Rental and Transaction models to support the new features.||
-|4|Create data fixtures for initial user credentials and room data.|
+|4|Allow renters to select rent date.|
+||Create data fixtures for initial user credentials and room data.|
 ||Review, document, and clean up all code.|
-||Ensure the application is ready for deployment.|
+
 
 ## Milestones
 |Iteration|Milestone|
