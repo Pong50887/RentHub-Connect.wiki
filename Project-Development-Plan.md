@@ -70,6 +70,8 @@ Each iteration starts on Monday and ends on Sunday.
 |3|The feedback and complaint management system is integrated and operational.|
 ||Payment history now displays detailed transaction information.|
 |4|The application runs on platforms meeting the software requirements, with initial data available for user setup.|
+|5|The property owners' dashboard is developed.|
+||Show room overview for property owners.|
 
 
 
