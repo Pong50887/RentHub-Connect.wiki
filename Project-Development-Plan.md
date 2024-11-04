@@ -57,7 +57,9 @@ Each iteration starts on Monday and ends on Sunday.
 |4|Allow renters to select rent date.|
 ||Create data fixtures for initial user credentials and room data.|
 ||Review, document, and clean up all code.|
-
+|5|Create a dashboard summarizing rental payments and income for property owners.|
+||Add a room list showing current rental status for property owners.|
+||Enable users to make monthly rental payments.|
 
 ## Milestones
 |Iteration|Milestone|
