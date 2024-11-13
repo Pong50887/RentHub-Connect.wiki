@@ -60,6 +60,11 @@ Each iteration starts on Monday and ends on Sunday.
 |5|Create a dashboard summarizing rental payments and income for property owners.|
 ||Add a room list showing current rental status for property owners.|
 ||Enable users to make monthly rental payments.|
+|6|Display room details, including size, amenities, and additional images.|
+||Implement renter authentication requiring citizen ID and phone number.|
+||Show the QR code account owner’s name for transparency.|
+||Add filters and extra details to the dashboard.|
+||Include a property location feature in the footer.|
 
 ## Milestones
 |Iteration|Milestone|
@@ -74,6 +79,11 @@ Each iteration starts on Monday and ends on Sunday.
 |4|The application runs on platforms meeting the software requirements, with initial data available for user setup.|
 |5|The property owners' dashboard is developed.|
 ||Show room overview for property owners.|
+|6|Room listings include size, amenities, location, and images.|
+||Renter registration requires citizen ID and phone number with validation.|
+||QR codes show the account owner’s name.|
+||Dashboard filters display detailed rental status and payments.|
+||Footer includes a location map for easier navigation.|
 
 
 
