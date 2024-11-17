@@ -23,6 +23,6 @@
 
 ``Transaction``: Represents financial transactions related to rent payments.
 
-``Notification``: Represents notifications sent to the renter, possibly for rental payment reminders, maintenance updates, or announcements.
+``Notification``: Represents notifications sent to the renter.
 
-``RentalPayment``: Represents the specific payments made by the renter towards their rental agreement, linking to associated transactions.
+``RentalPayment``: Represents the specific payments made by the renter towards their rental agreements.
