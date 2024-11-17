@@ -23,4 +23,8 @@
 
 ``Transaction``: Represents financial transactions related to rent payments.
 
+``RentalPayment``: Records renter payments, with fields for room, renter, amount, payment image, and status.
 
+``Notification``: Alerts renters, with fields for recipient, title, message, post date, and read status.
+
+``Status``: Enum with values ``approve``, ``reject``, and ``wait``.
