@@ -1,4 +1,4 @@
-## 1. After you've finished the Installation Tutorial
+## 1. After you've finished the [[Installation]] Tutorial
 you can run the application; run this in your terminal from the project directory
 ```commandline
 python manage.py runserver
