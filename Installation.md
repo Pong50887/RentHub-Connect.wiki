@@ -1,18 +1,17 @@
-## Installation
-### 1. Clone the repository
+## 1. Clone the repository
 Run this in your terminal
 ```
 git clone https://github.com/Pong50887/RentHub-Connect
 ```
-### 2. Navigate to the project directory
+## 2. Navigate to the project directory
 ```commandline
 cd RentHub-Connect
 ```
-### 3. Create a virtual environment
+## 3. Create a virtual environment
 ```commandline
 python -m venv myenv
 ```
-### 4. Activate the Virtual environment
+## 4. Activate the Virtual environment
 For Mac/Linux
 ```commandline
 source myenv/bin/activate
@@ -21,14 +20,14 @@ For Windows
 ```commandline
 .\myenv\Scripts\activate
 ```
-### 5. Install requirements
+## 5. Install requirements
 ```
 pip install -r requirements.txt
 ```
-### 6. Create your own .env file
+## 6. Create your own .env file
 In the `sample.env` file, we have provided everything necessary to run the file,
 So you can duplicate and rename it to `.env`
-#### To create a .env file in terminal
+### To create a .env file in terminal
 For Mac/Linux
 ```commandline
 cp sample.env .env
@@ -44,17 +43,17 @@ Follow these tutorial, you only have to get values for your .env <br>
 [Amazon S3 tutorial](https://www.youtube.com/watch?v=JQVQcNN0cXE) <br>
 
 
-### 7. Migrate
+## 7. Migrate
 ```commandline
 python manage.py migrate
 ```
 
-### 8. Run tests
+## 8. Run tests
 ```commandline
 python manage.py test
 ```
 
-### 9. Load data
+## 9. Load data
 Media files 
 First, download awscli
 
