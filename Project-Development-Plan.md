@@ -65,6 +65,8 @@ Each iteration starts on Monday and ends on Sunday.
 ||Show the QR code account owner’s name for transparency.|
 ||Add filters and extra details to the dashboard.|
 ||Include a property location feature in the footer.|
+|7|Fix all reported bugs from prior iterations.|
+||Final testing and deployment of the application.|
 
 ## Milestones
 |Iteration|Milestone|
@@ -84,6 +86,9 @@ Each iteration starts on Monday and ends on Sunday.
 ||QR codes show the account owner’s name.|
 ||Dashboard filters display detailed rental status and payments.|
 ||Footer includes a location map for easier navigation.|
+|7|The application is fully functional and deployed to the hosting platform.|
+||Major bugs from previous iterations are resolved.|
+
 
 
 
